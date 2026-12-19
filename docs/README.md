@@ -16,6 +16,7 @@ Core references:
 - [Status And Progress Tracking](status-and-progress-tracking.md)
 - [Governance](governance.md)
 - [Adoption Levels](adoption-levels.md)
+- [Run Contract](run-contract.md) (rules for any runner or agent session, with a conformance checklist)
 - [Agent Instruction Adapters](agent-instruction-adapters.md)
 - [Comparisons](comparisons.md)
 - [Strengthening Work Orders](strengthening-work-orders.md)
@@ -25,6 +26,7 @@ Reusable setup files:
 
 - [Work Order Template](../templates/WO-template.md)
 - [Progress Record Template](../templates/PROGRESS-template.md)
+- [Audit Work Order Template](../templates/AUDIT-WO-template.md)
 - [Status Surface Map Template](../templates/status-surfaces-template.md)
 - [Contribution Guidance](../CONTRIBUTING.md)
 - [Support](../SUPPORT.md)
