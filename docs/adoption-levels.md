@@ -71,6 +71,8 @@ Add:
 - automated review
 - merge policy
 
+A runner at this level should follow the [run contract](run-contract.md).
+
 Best for:
 
 - many Work Orders

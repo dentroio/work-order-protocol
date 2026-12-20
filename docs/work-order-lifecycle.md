@@ -47,6 +47,11 @@ Readiness requires:
 - dependencies are explicit
 - owner or reviewer is known
 - unresolved questions are either answered or marked as research-only
+- the files the build list needs are inside the WO's stated file ownership
+- each acceptance criterion is achievable in the current code, or the WO says
+  what changes
+- every dependency is Complete
+- the validation plan can run in the environment where the work will be done
 
 ## 4. Accepted
 
@@ -60,6 +65,9 @@ Record the human owner's acceptance. In the default lightweight status scheme,
 separate readiness and approval states. Define the mapping explicitly in the
 [status record](status-and-progress-tracking.md#row-level-status). Neither a
 populated template nor an agent's readiness assessment grants authorization.
+
+Where a runner dispatches work, record Ready in a change merged to the default
+branch before dispatch; see the [run contract](run-contract.md).
 
 ## 5. Claimed / Assigned
 

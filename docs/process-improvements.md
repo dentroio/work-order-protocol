@@ -138,4 +138,9 @@ If your process already has Work Orders, the highest-value additions are:
 4. Add Expected Change Surface and Do NOT Change.
 5. Add Validation Plan.
 6. Add required Follow-On Capture at closeout.
+7. Adopt the [run contract](run-contract.md) for runners and agent sessions:
+   read the WO from the default branch, preserve work on every exit, write a
+   handoff, size WOs for one run, and keep the documented merge practice true.
+8. Use the [audit WO template](../templates/AUDIT-WO-template.md) for
+   read-only reviews.
 
