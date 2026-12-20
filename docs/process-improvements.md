@@ -161,6 +161,11 @@ Rules:
 - Ownership lists must include the callers and wiring files a change has to edit
   (registration points, setup code). A missing file is the most common reason a
   run blocks.
+- Ownership checks must cross layers. When a change spans a client and a
+  server (for example a new field the agent sends and the backend reads), list
+  the files on both sides. Prefer a dispatcher preflight that compares owned
+  paths with the files that mention the symbols the Work Order names, over
+  relying on the author's memory.
 - A Work Order that edits files the agent cannot push (for example workflow
   files) states how the change is delivered.
 - Acceptance for software shipped to endpoints includes a clean-environment test,
