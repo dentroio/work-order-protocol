@@ -128,6 +128,44 @@ Closing a Work Order should produce a useful historical record:
 
 This is what makes the next Work Order better.
 
+## 10. Run Lifecycle: One Work Order, Several Runs
+
+A Work Order is a contract, not a conversation. An agent run is one session
+working that contract. Large or blocked Work Orders take more than one run, so
+say what carries over and what does not.
+
+A run ends when the agent finishes, reports it is blocked, stops without a
+handoff, stalls, hits a usage limit, or reaches the time limit (set by the
+dispatcher; 180 minutes in the reference implementation).
+
+What a later run gets:
+
+- the branch, with the earlier run's files and commits (a dispatcher should save
+  unfinished work as a clearly labelled work-in-progress commit)
+- the Work Order file, which the agent re-reads
+- the handoff note the earlier run wrote
+- any resume note the project manager adds
+
+What it does not get: the earlier conversation, what was tried, or why. Anything
+the next run needs must be written into one of the four items above.
+
+Rules:
+
+- The dispatcher is the tool (a script) that starts runs; the project manager or
+  orchestrator invokes it. It is not a person.
+- Before a resume, bring the branch up to date with the default branch so the
+  agent does not work from a stale copy of the Work Order. A dispatcher should
+  read the Work Order from the default branch on every run.
+- A claim or draft pull request is not the work pull request. Mark it
+  "do not merge until Review"; merging it can delete the branch.
+- Ownership lists must include the callers and wiring files a change has to edit
+  (registration points, setup code). A missing file is the most common reason a
+  run blocks.
+- A Work Order that edits files the agent cannot push (for example workflow
+  files) states how the change is delivered.
+- Acceptance for software shipped to endpoints includes a clean-environment test,
+  and for any build artifact, a check that it is where users are told to get it.
+
 ## Suggested Additions To Existing Processes
 
 If your process already has Work Orders, the highest-value additions are:
