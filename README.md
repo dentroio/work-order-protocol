@@ -179,6 +179,13 @@ Orders from a terminal and a pull request.
 10. [Comparisons](docs/comparisons.md)
 11. [Governance](docs/governance.md)
 12. [Strengthening Work Orders](docs/strengthening-work-orders.md)
+13. [Run Contract](docs/run-contract.md): rules for any runner or agent session,
+    with a conformance checklist
+14. [Process Improvements](docs/process-improvements.md): lessons from real use,
+    including the run lifecycle (what a resumed agent run does and does not
+    inherit)
+15. [Audit Work Order Template](templates/AUDIT-WO-template.md): for read-only
+    reviews
 
 ## Relationship To Agentic Factory
 
