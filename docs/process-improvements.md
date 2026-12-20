@@ -158,6 +158,17 @@ Rules:
   read the Work Order from the default branch on every run.
 - A claim or draft pull request is not the work pull request. Mark it
   "do not merge until Review"; merging it can delete the branch.
+- Treat file ownership as two tiers, not one wall. Paths a Work Order names under
+  Do NOT Change, and never-touch areas (secrets, signing keys, enforcement,
+  unrelated services), are a hard stop. Any other file the run must edit to meet
+  the acceptance criteria is allowed if the run declares it as a scope exception
+  in its handoff with a one-line reason; the reviewer sees the list in the pull
+  request. This keeps the audit trail without stopping a run for each wiring
+  file, schema or documentation file the change needs.
+- An agent that hits a missing number, a check its sandbox cannot run, or a design
+  choice the Work Order does not settle should pick the smallest safe option,
+  record it under Decisions in the handoff, and continue. Stop only for a hard
+  gate or missing access, and finish all independent work first.
 - Ownership lists must include the callers and wiring files a change has to edit
   (registration points, setup code). A missing file is the most common reason a
   run blocks.
