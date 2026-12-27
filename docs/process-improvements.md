@@ -165,6 +165,9 @@ Rules:
   files) states how the change is delivered.
 - Acceptance for software shipped to endpoints includes a clean-environment test,
   and for any build artifact, a check that it is where users are told to get it.
+- Automatic cleanup of run directories checks for a live run before deleting.
+  A new run can sit on a branch whose earlier pull request already merged, so
+  pull request state alone does not mean the directory is finished.
 
 ## Suggested Additions To Existing Processes
 
