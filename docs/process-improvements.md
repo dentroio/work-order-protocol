@@ -168,6 +168,10 @@ Rules:
 - Automatic cleanup of run directories checks for a live run before deleting.
   A new run can sit on a branch whose earlier pull request already merged, so
   pull request state alone does not mean the directory is finished.
+- A local gate is tested by making an early step fail. A runner that executes a
+  whole step in one shell reports only the last command unless it stops on the
+  first error, and the same build file can behave differently between tool
+  versions, so test it on the machines that run it.
 
 ## Suggested Additions To Existing Processes
 
